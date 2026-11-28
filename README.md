@@ -1,16 +1,30 @@
-## Hi there 👋
+# Olá! 👋 Sou Zacarias Vemba
 
-<!--
-**zacariasDev/ZacariasDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Estudante de Engenharia Informática | Desenvolvedor de Software
 
-Here are some ideas to get you started:
+Bem-vindo ao meu perfil GitHub!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou estudante de Engenharia Informática,
+interessado no desenvolvimento de sistemas
+de informação, aplicações web e tecnologias.
+
+## 💻 Tecnologias
+
+- PHP
+- C#
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+- MySQL
+- Git e GitHub
+
+## 🚀 Objetivos
+
+Desenvolver soluções tecnológicas,
+aprimorar as minhas competências
+e contribuir para projetos de software.
+
+## 📫 Contacto
+
+- LinkedIn: [Meu perfil](LINK_DO_LINKEDIN)
