@@ -27,4 +27,4 @@ e contribuir para projetos de software.
 
 ## 📫 Contacto
 
-- LinkedIn: [Meu perfil](LINK_DO_LINKEDIN)
+- LinkedIn: Zacarias Vemba
